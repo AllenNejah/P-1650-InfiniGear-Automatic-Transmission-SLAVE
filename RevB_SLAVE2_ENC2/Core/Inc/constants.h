@@ -36,7 +36,7 @@
 //Total shifts = MAXPOS/NUM_OF_RUN = 10
 //Total steps = STEPS_PER_RUN*NUM_OF_RUN*Totalshifts
 #define STEPS_PER_RUN 5  //10
-#define NUM_OF_RUN 41   //10
+#define NUM_OF_RUN 82   //10
 
 #define RANDOMGEAR -1
 
